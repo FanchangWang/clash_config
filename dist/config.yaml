@@ -96,7 +96,7 @@ proxies:
     udp: true
   - name: 法国-hysteria-1
     type: hysteria
-    server: 62.210.124.132
+    server: 62.210.70.191
     port: 24667
     auth-str: dongtaiwang.com
     sni: bing.com
