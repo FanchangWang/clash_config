@@ -13,7 +13,7 @@ all:
     down: 55 Mbps
   - name: 美国-hysteria-1
     type: hysteria
-    server: 137.175.82.41
+    server: 137.175.82.44
     protocol: udp
     port: 25673
     auth-str: dongtaiwang.com
@@ -29,7 +29,7 @@ all:
     disable-mtu-discovery: true
   - name: 美国-hysteria-2
     type: hysteria
-    server: 137.175.82.41
+    server: 137.175.82.42
     protocol: udp
     port: 25671
     auth-str: dongtaiwang.com
@@ -45,7 +45,7 @@ all:
     disable-mtu-discovery: true
   - name: 美国-hysteria-3
     type: hysteria
-    server: 137.175.82.41
+    server: 137.175.82.43
     protocol: udp
     port: 25672
     auth-str: dongtaiwang.com
@@ -218,7 +218,7 @@ udp:
     down: 55 Mbps
   - name: 美国-hysteria-1
     type: hysteria
-    server: 137.175.82.41
+    server: 137.175.82.44
     protocol: udp
     port: 25673
     auth-str: dongtaiwang.com
@@ -234,7 +234,7 @@ udp:
     disable-mtu-discovery: true
   - name: 美国-hysteria-2
     type: hysteria
-    server: 137.175.82.41
+    server: 137.175.82.42
     protocol: udp
     port: 25671
     auth-str: dongtaiwang.com
@@ -250,7 +250,7 @@ udp:
     disable-mtu-discovery: true
   - name: 美国-hysteria-3
     type: hysteria
-    server: 137.175.82.41
+    server: 137.175.82.43
     protocol: udp
     port: 25672
     auth-str: dongtaiwang.com
@@ -431,7 +431,7 @@ ai_gemini:
 porn_all:
   - name: 美国-hysteria-1
     type: hysteria
-    server: 137.175.82.41
+    server: 137.175.82.44
     protocol: udp
     port: 25673
     auth-str: dongtaiwang.com
@@ -447,7 +447,7 @@ porn_all:
     disable-mtu-discovery: true
   - name: 美国-hysteria-2
     type: hysteria
-    server: 137.175.82.41
+    server: 137.175.82.42
     protocol: udp
     port: 25671
     auth-str: dongtaiwang.com
@@ -463,7 +463,7 @@ porn_all:
     disable-mtu-discovery: true
   - name: 美国-hysteria-3
     type: hysteria
-    server: 137.175.82.41
+    server: 137.175.82.43
     protocol: udp
     port: 25672
     auth-str: dongtaiwang.com
@@ -496,7 +496,7 @@ porn_all:
 porn_x:
   - name: 美国-hysteria-1
     type: hysteria
-    server: 137.175.82.41
+    server: 137.175.82.44
     protocol: udp
     port: 25673
     auth-str: dongtaiwang.com
@@ -512,7 +512,7 @@ porn_x:
     disable-mtu-discovery: true
   - name: 美国-hysteria-2
     type: hysteria
-    server: 137.175.82.41
+    server: 137.175.82.42
     protocol: udp
     port: 25671
     auth-str: dongtaiwang.com
@@ -528,7 +528,7 @@ porn_x:
     disable-mtu-discovery: true
   - name: 美国-hysteria-3
     type: hysteria
-    server: 137.175.82.41
+    server: 137.175.82.43
     protocol: udp
     port: 25672
     auth-str: dongtaiwang.com

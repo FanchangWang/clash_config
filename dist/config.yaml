@@ -58,7 +58,7 @@ proxies:
     down: 55 Mbps
   - name: 美国-hysteria-1
     type: hysteria
-    server: 137.175.82.41
+    server: 137.175.82.44
     protocol: udp
     port: 25673
     auth-str: dongtaiwang.com
@@ -74,7 +74,7 @@ proxies:
     disable-mtu-discovery: true
   - name: 美国-hysteria-2
     type: hysteria
-    server: 137.175.82.41
+    server: 137.175.82.42
     protocol: udp
     port: 25671
     auth-str: dongtaiwang.com
@@ -90,7 +90,7 @@ proxies:
     disable-mtu-discovery: true
   - name: 美国-hysteria-3
     type: hysteria
-    server: 137.175.82.41
+    server: 137.175.82.43
     protocol: udp
     port: 25672
     auth-str: dongtaiwang.com
